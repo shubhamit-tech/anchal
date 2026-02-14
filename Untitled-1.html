@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Anchal ❤️</title>
+
+<style>
+
+body{
+
+margin:0;
+padding:0;
+background: linear-gradient(45deg,#ff416c,#ff758c,#ff7eb3);
+font-family: Arial;
+text-align:center;
+color:white;
+overflow:hidden;
+
+}
+
+.container{
+
+margin-top:150px;
+animation: fadeIn 2s;
+
+}
+
+@keyframes fadeIn{
+
+from{opacity:0; transform:translateY(50px);}
+to{opacity:1; transform:translateY(0);}
+
+}
+
+button{
+
+padding:15px 35px;
+font-size:22px;
+border:none;
+border-radius:30px;
+margin:20px;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+#yes{
+
+background:white;
+color:#ff416c;
+
+}
+
+#yes:hover{
+
+transform:scale(1.1);
+
+}
+
+#no{
+
+background:black;
+color:white;
+position:absolute;
+
+}
+
+/* floating hearts */
+
+.heart{
+
+position:absolute;
+font-size:25px;
+animation: float 5s linear infinite;
+
+}
+
+@keyframes float{
+
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-10vh);}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+<h1>Happy Valentine Day Anchal ❤️</h1>
+
+<h2>Do You Love Me ? 💕</h2>
+
+<button id="yes" onclick="next()">Yes ❤️</button>
+
+<button id="no" onmouseover="move()">No 😜</button>
+
+</div>
+
+
+<script>
+
+function next(){
+
+document.body.style.opacity="0";
+
+setTimeout(function(){
+
+window.location="love.html";
+
+},1000);
+
+}
+
+function move(){
+
+var btn=document.getElementById("no");
+
+btn.style.top=Math.random()*500+"px";
+btn.style.left=Math.random()*500+"px";
+
+}
+
+/* hearts */
+
+setInterval(function(){
+
+var heart=document.createElement("div");
+
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+
+document.body.appendChild(heart);
+
+setTimeout(function(){
+
+heart.remove();
+
+},5000);
+
+},300);
+
+</script>
+
+
+</body>
+</html>
